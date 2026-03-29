@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Alert Silencer",
+  "version": "1.0.0",
+  "description": "Silently suppresses alert/confirm/prompt dialogs. No UI.",
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["silence.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
